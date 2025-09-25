@@ -1,0 +1,7 @@
+{
+  "name": "mini-fb-angular",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
