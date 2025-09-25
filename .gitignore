@@ -41,6 +41,7 @@ yarn-error.log
 .c9/
 *.launch
 .settings/
+.env
 *.sublime-project
 *.sublime-workspace
 
